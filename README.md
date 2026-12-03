@@ -11,5 +11,10 @@ make.fun env (`MAKEFUN_ENV_URL`): `POST /game` serves the game in play,
 `POST /move` plays a move. Deterministic: fixed node budget, no clock,
 no unseeded randomness.
 
+Practice trial-0 (kit grade-local, 24 games): Elo 1031 — 3 wins, 13 draws,
+8 losses; deterministic, replay matched byte for byte.
+
 The readable source is `src.py` (kept beside the entry; see the kit's
-`compress` record). `main.py` is the kit-compressed form of that source.
+`compress` record). `main.py` is the kit-compressed form of that source —
+3,457 bytes, under the 4,096-byte cap (LICENSE + README + main.py total
+5,548 bytes, under the 8,192-byte repo cap).
