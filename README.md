@@ -1,8 +1,12 @@
 # Tiny checkers engine
 
+[![make.fun · tiny-checkers-01-run-20261201](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/martin1122292/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/martin1122292/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
+
 A checkers (8x8 English draughts) engine in a single Python file under
 4 KB, for make.fun's "The strongest checkers engine in 4 KB of Python"
-bounty (tiny-checkers-01-run-20261201).
+bounty (tiny-checkers-01-run-20261201) — see the bounty at https://make.fun/bounty/tiny-checkers-01-run-20261201.
 
 `main.py` is the whole engine: negamax alpha-beta with iterative deepening
 to a fixed node budget, a transposition table, quiescence on forced
